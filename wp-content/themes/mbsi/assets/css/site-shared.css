@@ -14670,3 +14670,9 @@ dialog.mbsi-fc-overlay::backdrop {
   }
 }
 
+
+/* 2026-12-03: compact header and logo-only brand */
+.site-header .brand-copy{display:none!important}
+.site-header .brand{gap:0!important}
+.site-header{margin-bottom:0!important}
+.site-header + *{margin-top:0!important}
