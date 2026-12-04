@@ -14676,3 +14676,6 @@ dialog.mbsi-fc-overlay::backdrop {
 .site-header .brand{gap:0!important}
 .site-header{margin-bottom:0!important}
 .site-header + *{margin-top:0!important}
+/* Close the exported header-template spacer before page content on every route. */
+body > .mbsi-elementor-site-part--header + main{margin-top:-32px!important}
+body > .mbsi-elementor-site-part--header{margin-bottom:0!important;padding-bottom:0!important}
