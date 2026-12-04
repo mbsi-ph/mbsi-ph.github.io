@@ -14705,3 +14705,9 @@ html[data-mbsi-theme=dark] .mbsi-affiliate-logo--leading img{content:url('/wp-co
 .affiliate-section--partners .mbsi-affiliate-logo--ksearch{transform:translateY(-12px)!important}
 .affiliate-section--partners .mbsi-affiliate-logo--leading{transform:translateY(-6px)!important}
 
+
+/* Restore Financial Reporting hero artwork behind the blue text overlay. */
+body.mbsi-banner-financial-services .page-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:#002b68!important}
+body.mbsi-banner-financial-services .page-hero::after{display:block!important;position:absolute!important;inset:0 0 0 auto!important;width:58%!important;height:100%!important;z-index:0!important;background-image:url("/wp-content/themes/mbsi/assets/img/financial-reporting-banner-clean.optimized.webp")!important;background-position:79% 52%!important;background-size:cover!important;background-repeat:no-repeat!important;opacity:1!important;content:""!important}
+body.mbsi-banner-financial-services .page-hero::before{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;background:linear-gradient(90deg,rgba(0,43,104,.99) 0%,rgba(0,60,143,.93) 38%,rgba(0,43,104,.64) 57%,rgba(0,43,104,.12) 76%,transparent 100%)!important;content:""!important}
+body.mbsi-banner-financial-services .page-hero>*{position:relative!important;z-index:2!important}
