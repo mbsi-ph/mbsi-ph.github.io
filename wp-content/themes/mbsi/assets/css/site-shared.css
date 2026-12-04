@@ -14700,3 +14700,8 @@ html[data-mbsi-theme=dark] .affiliate-section--partners .affiliate-contact-list 
 /* Partner logo dark-mode artwork */
 html[data-mbsi-theme=dark] .mbsi-affiliate-logo--ksearch img{content:url('/wp-content/themes/mbsi/assets/img/ksearch-logo-dark.png')!important;filter:none!important}
 html[data-mbsi-theme=dark] .mbsi-affiliate-logo--leading img{content:url('/wp-content/themes/mbsi/assets/img/leading-edge-logo-dark.png')!important;filter:none!important}
+
+/* Align the visible partner-logo bounds to the shared top and baseline. */
+.affiliate-section--partners .mbsi-affiliate-logo--ksearch{transform:translateY(-12px)!important}
+.affiliate-section--partners .mbsi-affiliate-logo--leading{transform:translateY(-6px)!important}
+
