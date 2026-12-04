@@ -14679,3 +14679,20 @@ dialog.mbsi-fc-overlay::backdrop {
 /* Close the exported header-template spacer before page content on every route. */
 body > .mbsi-elementor-site-part--header + main{margin-top:-32px!important}
 body > .mbsi-elementor-site-part--header{margin-bottom:0!important;padding-bottom:0!important}
+
+/* Partner cards: balanced logo stage, clear contact rows, readable in dark mode. */
+.affiliate-section--partners .affiliate-card{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;min-height:230px!important;padding:24px 22px!important;text-align:left!important}
+.affiliate-section--partners .affiliate-logo-stage{height:82px!important;min-height:82px!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.affiliate-section--partners .mbsi-affiliate-logo{width:min(100%,280px)!important;height:74px!important;margin:0 auto!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.affiliate-section--partners .mbsi-affiliate-logo img{width:100%!important;height:100%!important;object-fit:contain!important}
+.affiliate-section--partners .mbsi-affiliate-logo--ksearch{transform:translateY(-5px)}
+.affiliate-section--partners .affiliate-card .elementor-heading-title{display:none!important}
+.affiliate-section--partners .affiliate-contact-list{width:100%!important;max-width:440px!important;margin:8px auto 0!important}
+.affiliate-section--partners .affiliate-contact-list .elementor-icon-list-items{display:grid!important;gap:12px!important;margin:0!important;padding:0!important;list-style:none!important}
+.affiliate-section--partners .affiliate-contact-list .elementor-icon-list-item a{display:flex!important;align-items:center!important;gap:11px!important;line-height:1.45!important}
+.affiliate-section--partners .affiliate-contact-list .elementor-icon-list-item a:before{width:20px;flex:0 0 20px;text-align:center;color:#155fa8;font-size:17px;font-weight:700}
+.affiliate-section--partners .affiliate-contact-list .elementor-icon-list-item a[href^="https"]:before{content:"↗"}
+.affiliate-section--partners .affiliate-contact-list .elementor-icon-list-item a[href^="mailto"]:before{content:"✉"}
+html[data-mbsi-theme=dark] .affiliate-section--partners .affiliate-card{background:#171c22!important;border-color:#343b44!important;color:#e8edf3!important}
+html[data-mbsi-theme=dark] .affiliate-section--partners .affiliate-card .elementor-icon-list-text,html[data-mbsi-theme=dark] .affiliate-section--partners .affiliate-card .elementor-icon-list-text strong{color:#e8edf3!important}
+html[data-mbsi-theme=dark] .affiliate-section--partners .affiliate-contact-list .elementor-icon-list-item a:before{color:#79baff}
