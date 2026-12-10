@@ -14715,3 +14715,11 @@ body.mbsi-banner-financial-services .page-hero>*{position:relative!important;z-i
 /* Restore the company name beside the header logo. */
 .site-header .brand-copy{display:flex!important;flex-direction:column!important;justify-content:center!important}
 .site-header .brand-name,.site-header .brand-tagline{display:block!important}
+
+/* Unified service-page typography and card rhythm */
+:root{--mbsi-service-font:var(--font-sans,Arial,sans-serif)}
+body:has(.service-detail) .page-hero h1,body:has(.service-detail) .service-detail h1,body:has(.service-detail) .service-detail h2,body:has(.service-detail) .service-detail h3{font-family:var(--mbsi-service-font)!important;letter-spacing:-.02em!important}
+body:has(.service-detail) .service-detail :is(p,li){font-family:var(--mbsi-service-font)!important;line-height:1.65!important}
+body:has(.service-detail) .service-detail :is(.service-card,.benefit-card,.elementor-widget-icon-box){border-radius:14px!important}
+body:has(.service-detail) .service-detail :is(.service-card,.benefit-card){padding:clamp(20px,2.2vw,30px)!important}
+body:has(.service-detail) .service-detail :is(.service-grid,.benefit-grid){gap:clamp(16px,2vw,24px)!important}
