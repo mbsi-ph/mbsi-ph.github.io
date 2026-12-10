@@ -14723,3 +14723,12 @@ body:has(.service-detail) .service-detail :is(p,li){font-family:var(--mbsi-servi
 body:has(.service-detail) .service-detail :is(.service-card,.benefit-card,.elementor-widget-icon-box){border-radius:14px!important}
 body:has(.service-detail) .service-detail :is(.service-card,.benefit-card){padding:clamp(20px,2.2vw,30px)!important}
 body:has(.service-detail) .service-detail :is(.service-grid,.benefit-grid){gap:clamp(16px,2vw,24px)!important}
+
+/* Shared card system for service detail pages: uniform height, structure and spacing. */
+body:has(.service-detail) .detail-card-grid{align-items:stretch!important;grid-auto-rows:1fr!important;gap:24px!important}
+body:has(.service-detail) .detail-card-grid .detail-card:has(> .detail-icon){height:100%!important;min-height:390px!important;grid-template-rows:94px minmax(5.5em,auto) 1fr!important;border:1px solid #d7e0ea!important;border-radius:16px!important;box-shadow:0 14px 34px rgba(0,60,143,.08)!important}
+body:has(.service-detail) .detail-card-grid .detail-card:has(> .detail-icon)::before{height:94px!important}
+body:has(.service-detail) .detail-card:has(> .detail-icon)>p{min-height:5.5em!important;padding:22px 24px 0!important;font-size:1rem!important;line-height:1.6!important}
+body:has(.service-detail) .detail-card:has(> .detail-icon)> .mbsi-check-list{align-content:start!important;gap:12px!important;padding:20px 24px 26px!important}
+body:has(.service-detail) .detail-card:has(> .detail-icon) h3{font-size:clamp(1.05rem,1.25vw,1.22rem)!important;line-height:1.3!important}
+@media(max-width:720px){body:has(.service-detail) .detail-card-grid .detail-card:has(> .detail-icon){min-height:0!important;height:auto!important;grid-template-rows:82px auto auto!important}body:has(.service-detail) .detail-card:has(> .detail-icon)>p{min-height:0!important;padding:20px 20px 0!important}body:has(.service-detail) .detail-card:has(> .detail-icon)>.mbsi-check-list{padding:18px 20px 22px!important}}
